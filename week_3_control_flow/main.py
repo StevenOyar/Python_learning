@@ -11,5 +11,3 @@ elif marks >= 60:
     print("D")
 else:
     print("F")
-
-
